@@ -1,0 +1,32 @@
+h1{ font-size: 4 rem;
+    letter-spacing: 10 px
+   
+}
+header {
+    background-image: url(esempioimmagine1.jpg);
+    background-position: center;
+    background-size: cover;
+}
+body{
+    background-color: black;
+}
+ul{
+    list-style-type: none;
+}
+ 
+    
+}
+.footer-custom{
+    height: 300px;
+}
+@media screen and (max-width 67opx) {
+    h1 {
+        font-size:2rem
+    }
+.list-footer{start !important
+    
+}
+}
+nav{
+    z-index: 999;
+}
